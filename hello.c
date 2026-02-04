@@ -3,6 +3,7 @@
 int main() {
 char str[100];
 int i, len;
+// Read a string from the user.
 printf("Enter a string: ");
 gets(str);
 len = strlen(str);
